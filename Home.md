@@ -1,3 +1,5 @@
+https://github.com/kouamano/RECURSIVE-SYSTEM/blob/cq/icon3.png
+
 ## 目的
 汎用的な形式記述。
 
